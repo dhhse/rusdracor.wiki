@@ -12,7 +12,7 @@
 # Next step (16-18th of December)
 
 * Mark with relation labels at least 20 dramas.
-* Keep on doing the spreadSheet.
+* Keep on doing the spreadSheet: https://docs.google.com/spreadsheets/d/1tPmjl1jZrdz8x6hitzjp48XycPxaBz37OoXI2_rzdWo/edit#gid=0
 * Meet Frank and discuss the prodgress, mistakes, problems, ideas.
 
 
