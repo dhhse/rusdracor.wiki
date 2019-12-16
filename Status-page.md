@@ -13,7 +13,7 @@
 
 * The tag <associated_with> seems to be not clear at all. We tag with it all subordinated persons. In Russian drama they are servants (слуги), favourites (наперсники, наперсницы), nurses (няньки, мамки), viziers (визири), aldermen (вельможи) etc. So, very-very varied relations, on my point of view. I would suggest to split they into two groups: servants and nursers (those who have a lower status) with a tag (let's say) <servant_of> and <subordinate_to> for others. Anyway, the tag <associated_with> is not understandable, but could be...
 
-*There are relations that are clear, but they are not written explicitly. For example:
+* There are relations that are clear, but they are not written explicitly. For example:
 
 Бригадир.
 
