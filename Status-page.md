@@ -7,7 +7,7 @@
 * We keep on doing a [spreadSheet](https://docs.google.com/spreadsheets/d/1tPmjl1jZrdz8x6hitzjp48XycPxaBz37OoXI2_rzdWo/edit?ts=5dd2fb0d#gid=0). Here we write out relation labels, done explicitly, and mark labels, which is clear (or checked) out of context.
 
 
-# Questions from Anna:
+# Questions:
 
 * When I was labeling the drama "Бригадир", I noticed that Castlist and listPerson are not equal. And one of the character has the id "Syn" (son) instead of Ivanushka. It is not a problem for labeling relashions, but it seems that the castlist is not perfectly full or reliable (Danya explained me that there are persons who are not mentioned in a castlist, and conversaly). So, should we rely on a castlist?
 
@@ -26,6 +26,8 @@
 Here we see that Brigadir is a parent of Ivanushka. But we all understand, that Brigadirsha is a wife of Brigadir and it's quite clear, that Brigadirsha is also a parent of Ivanushka. I suggest to use a special tag <implicit> for such cases. What do you think?
 
 * The tag <lover_of> should't be directed. The tag is about mutual relation between two persons. Sometimes a fiance is also called "lover of". Even if it is written "ее/его любовник", it doesn't differ from friens, which are also written often like "друг его". 
+
+* We fixed up our project in a rusdracor's fork on GitHub. Could you check, if it's all right and you can see all commits and files?
 
 
 # Next step (16-18th of December)
