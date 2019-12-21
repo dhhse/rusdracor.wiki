@@ -29,6 +29,9 @@ Here we see that Brigadir is a parent of Ivanushka. But we all understand, that 
 
 * We fixed up our project in a rusdracor's fork on GitHub. Could you check, if it's all right and you can see all commits and files?
 
+* Is it right that we always tag a parent like active and a child like passive? Is it applicable as well for the connection like master-active and servant-passive or uncle-active and cousin-passive? Or we should rely only on the grammatical part (like there Андрей, слуга г. Здравомыслова): Nom means active, Gen means passive? I'm confused a little.
+
+
 
 # Next step (16-18th of December)
 
